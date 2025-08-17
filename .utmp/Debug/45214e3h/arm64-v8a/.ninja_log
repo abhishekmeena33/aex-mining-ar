@@ -1,0 +1,10 @@
+# ninja log v5
+230	26628	7734912054357853	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	105008cc50c49c08
+1060	26718	7734912058501528	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	aed2896a03e548a0
+165	26889	7734912059713330	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	7818676b51b3b2b6
+3	26949	7734912060390049	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	5e8f220bcb99d364
+120	27147	7734912063174126	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	e2a4d3485858fc1d
+997	27925	7734912071324157	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	ae8b781aca77bf6e
+205	28230	7734912074657600	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8125f03d0a29f655
+85	28745	7734912078927113	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1e7762ce6756ad5a
+28749	29314	7734912085732997	D:/Unity/aex-mining-ar/Library/PramData/AndroidApplicationController/Cache/com.UnityTechnologies.com.unity.template.urpblank/gradle-project/unityLibrary/build/intermediates/cxx/Debug/45214e3h/obj/arm64-v8a/libgame.so	b6fb715229e7c9af
